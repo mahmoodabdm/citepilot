@@ -1,14 +1,18 @@
 import "./globals.css";
+
 export const metadata = {
-  title: "DOI2APA - Free DOI to Citation",
-  description: "Convert DOI to APA, MLA, Chicago, BibTeX instantly",
+  metadataBase: new URL("https://citepilot-rho.vercel.app"),
+  title: "CitePilot - Free Citation Generator | APA, MLA, Chicago & More",
+  description:
+    "Paste a DOI, ISBN, or URL and get a perfect citation in APA, MLA, Chicago, Harvard, IEEE, and more. Free, no signup.",
 };
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body className="flex flex-col min-h-screen">
         <div className="flex-grow">{children}</div>
-        
+
         <footer className="bg-gray-900 text-white py-8 mt-12">
           <div className="max-w-5xl mx-auto px-6">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-6">
@@ -47,7 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </div>
             </div>
             <div className="border-t border-gray-800 pt-6 text-center text-gray-500 text-sm">
-              <p>© 2026 DOI2APA - Free, No Signup, Accurate - Made for researchers worldwide</p>
+              <p>© 2026 CitePilot - Free, No Signup, Accurate</p>
             </div>
           </div>
         </footer>
