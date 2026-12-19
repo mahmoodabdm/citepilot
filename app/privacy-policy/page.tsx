@@ -6,7 +6,7 @@ export default function Page() {
         <p className="text-gray-600 mb-4">Effective Date: October 7, 2026</p>
         
         <h2 className="text-2xl font-semibold mt-6 mb-3">1. Introduction</h2>
-        <p className="mb-4 text-gray-700">At DOI2APA (doi2apa.com), we respect your privacy. This policy explains what information we collect and how we use it.</p>
+        <p className="mb-4 text-gray-700">At CitePilot (citepilot-rho.vercel.app), we respect your privacy. This policy explains what information we collect and how we use it.</p>
         
         <h2 className="text-2xl font-semibold mt-6 mb-3">2. Information We Collect</h2>
         <p className="mb-4 text-gray-700">We do NOT collect personal information. When you paste a DOI, we fetch metadata from Crossref API (public data). We do not store your DOIs, citations, or IP addresses on our servers.</p>
