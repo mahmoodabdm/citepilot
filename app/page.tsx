@@ -27,8 +27,11 @@ export default function Home() {
     <main className="min-h-screen bg-gradient-to-b from-blue-50 to-white">
       <div className="max-w-5xl mx-auto p-6 md:p-12">
         <div className="text-center mb-10">
-          <h1 className="text-5xl md:text-6xl font-black mb-4">DOI<span className="text-blue-600">2</span>APA</h1>
-          <p className="text-xl text-gray-600">Free DOI to Citation Converter - 11 Styles Instantly</p>
+          <a href="/" className="inline-block text-2xl font-black mb-6">
+            Cite<span className="text-blue-600">Pilot</span>
+          </a>
+          <h1 className="text-5xl md:text-6xl font-black mb-4">Free Citation Generator</h1>
+          <p className="text-xl text-gray-600">Paste a DOI, ISBN, or link. Get a perfect citation in seconds.</p>
         </div>
 
         <div className="bg-white p-8 rounded-2xl shadow-xl border mb-10">
@@ -50,7 +53,7 @@ export default function Home() {
         </div>
 
         <div className="mt-12 text-center text-gray-500">
-          <p>© 2026 DOI2APA - Free, No Signup, Accurate</p>
+          <p>© 2026 CitePilot - Free, No Signup, Accurate</p>
           <a href="/sitemap.xml" className="text-blue-600 underline">Sitemap</a>
         </div>
       </div>
